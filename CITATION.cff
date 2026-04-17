@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "stop-prompting"
+message: "If you use this repository in research, internal documentation, or derivative system design, please cite it."
+type: software
+authors:
+  - family-names: "Mutlu"
+    given-names: "Tahsin Mert"
+    affiliation: "Independent"
+repository-code: "https://github.com/tahsinmert/stop-prompting"
+url: "https://github.com/tahsinmert/stop-prompting"
+abstract: "A Markdown-based micro-agent operating system for ChatGPT-style runtimes, including orchestration, memory, domain packs, budgeting, memory shards, install profiles, starter bundles, and packaged editions."
+license: "Apache-2.0"
+version: "1.0.0"
+date-released: "2026-04-17"
